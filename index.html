@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab4</title>
+    <Script>
+        var number1=3
+        console.log(number1)//3    >> before external
+
+        let number2=2.9
+        console.log(number2) //2.9
+
+        const number3=0xff 
+        console.log(number3) //225
+
+
+    </Script>
+    <script src="external.js"></script>
+
+</head>
+<body>
+    <h1>ITI</h1>
+    <script>
+        var number1=3
+        console.log(number1)//3    >>after
+
+        var number1=100
+        console.log(number1)//100  >>f
+
+        let number2=2.9
+        console.log(number2) //erorr
+
+        let number2=20
+        console.log(number2) //erorr >>f
+
+        const number3=0xff 
+        console.log(number3) //error
+
+//4---------------------------------------
+
+
+        var number1=3
+        let number2=2.9
+        const number3=0xff
+        var flag=true
+        var FirstName="ahmed"
+        var MiddleName='Hamada'
+        var LastName=`El-Shazly`
+
+        console.log(number1+number2) //5.9
+        console.log(flag+number2) //3.9
+        console.log(FirstName+flag) //ahmed true
+        console.log(number1*flag) //3 
+        console.log(10*flag) //10
+        console.log(number1/LastName) //not a number
+        let fullname=`My name is ${FirstName} ${MiddleName} ${LastName}`
+        console.log(fullname) //My name is ahmed Hamada El-Shazly
+
+
+    </script>
+</body>
+</html>
